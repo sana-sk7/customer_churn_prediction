@@ -1,0 +1,31 @@
+CustomerID,Gender,Age,Tenure,MonthlyCharges,Contract,Churn
+C001,Male,25,2,65.5,Month-to-month,1
+C002,Female,42,5,45.2,One year,0
+C003,Male,31,1,75.8,Month-to-month,1
+C004,Female,50,8,55.0,Two year,0
+C005,Male,28,3,80.3,Month-to-month,1
+C006,Female,36,6,49.5,One year,0
+C007,Male,45,7,42.0,Two year,0
+C008,Female,23,1,88.7,Month-to-month,1
+C009,Male,52,9,39.9,Two year,0
+C010,Female,39,4,62.4,One year,0
+C011,Male,29,2,91.2,Month-to-month,1
+C012,Female,48,7,47.8,Two year,0
+C013,Male,34,5,58.6,One year,0
+C014,Female,55,10,35.5,Two year,0
+C015,Male,41,6,51.3,One year,0
+C016,Female,26,2,78.9,Month-to-month,1
+C017,Male,47,8,44.5,Two year,0
+C018,Female,33,3,69.8,Month-to-month,1
+C019,Male,38,5,56.7,One year,0
+C020,Female,57,11,38.2,Two year,0
+C021,Male,30,2,85.1,Month-to-month,1
+C022,Female,44,6,52.6,One year,0
+C023,Male,24,1,94.3,Month-to-month,1
+C024,Female,51,9,41.7,Two year,0
+C025,Male,35,4,63.5,One year,0
+C026,Female,40,7,48.9,Two year,0
+C027,Male,27,2,82.4,Month-to-month,1
+C028,Female,49,8,36.8,One year,0
+C029,Male,32,3,71.6,Month-to-month,1
+C030,Female,46,6,53.2,Two year,0
